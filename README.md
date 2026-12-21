@@ -1,6 +1,6 @@
 # ShopNest - 30-Day Training Daily Diary
 
-**Student Name:** Sanjeev Choudhary  
+**Student Name:** Sanjeev Chaudhary  
 **College:** Guru Nanak Dev Engineering College (GNDEC), Ludhiana  
 **Project:** ShopNest (Full-Stack MERN E-Commerce Web Application)  
 **Training Duration:** 22 June 2026 – 24 July 2026  
