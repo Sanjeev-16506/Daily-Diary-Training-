@@ -1,4 +1,3 @@
-<img width="947" height="520" alt="image" src="https://github.com/user-attachments/assets/9dfd3b35-ccf3-471b-b042-3a696208dbc9" /># Day 01: Project Kickoff & Requirements Analysis
 
 - **Date:** Monday, 22 June 2026
 - **Project:** ShopNest (E-Commerce Website)
