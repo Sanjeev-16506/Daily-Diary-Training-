@@ -1,3 +1,4 @@
+# Day 01: Project Kickoff & Requirements Analysis
 
 - **Date:** Monday, 22 June 2026
 - **Project:** ShopNest (E-Commerce Website)
